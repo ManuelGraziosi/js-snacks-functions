@@ -4,6 +4,11 @@ const names = ["Anna", "Luca", "Marco", "Adele", "Giovanni", "Alessandra"];
 
 
 // Dichiara la funzione qui.
+/**
+ * 
+ * @param {Array} inputArray 
+ * @returns {Array}
+ */
 
 function firstLettersFromArray(inputArray) {
     const resultArray = [];
